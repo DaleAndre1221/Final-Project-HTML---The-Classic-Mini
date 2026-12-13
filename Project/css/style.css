@@ -1,0 +1,1115 @@
+/****************************************************************************************/
+/* 
+1.0 Index.html 
+
+
+*/
+/****************************************************************************************/
+/*------------------------------- Index / Home ----------------------------------------*/
+/****************************************************************************************/
+
+/* ----- Reset and base ----- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #18202b;
+  background-color: #E8E4D9;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1 h2 h3 {
+  font-family: "Dancing Script", sans-serif;
+}
+
+/* ----- Header (filled by createHeader) ----- */
+#site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background-color: #004081;
+}
+
+.logo {
+  color: #f4c430;
+  font-family: "Spirax", sans-serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#site-header menu {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+#site-header nav a {
+  color: #ffffff;
+  font-family: "Rubik", sans-serif;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+/* Link to Javascript Navigation Header & Footer */
+#site-header a[aria-current="page"] {
+  color: #f4c430;
+  font-weight: bold;
+}
+
+/* ----- Mobile Navigation : Learnt from W3Schools ----- */
+/* Menu for Mobile  */
+.nav-toggle {
+  display: none;
+  background: none;
+  padding: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Navigation Menu display lines */
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  margin: 5px 0;
+  background-color: #f4c430;
+  border-radius: 2px;
+}
+
+/* Mobile friendly */
+@media (max-width: 768px) {
+  #site-header {
+    position: relative;
+    padding: 15px 20px;
+  }
+
+  /* Menu button */
+  .nav-toggle {
+    display: block;
+  }
+
+  /* minimize navigation button on */
+  #site-header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 15px;
+    left: auto;
+    width: 180px;
+    background-color: #171e51;
+    border: 1px solid #f4c430;
+    border-radius: 6px;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25); 
+  }
+
+  /* Show navigation when clicked*/
+  #site-header nav.active {
+    display: block;
+  }
+    
+  /* Stack navigation links stacked */
+  #site-header menu {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    gap: 0;
+    }
+
+  #site-header menu li {
+    width: 100%;
+    text-align: center;
+  }
+
+  #site-header menu li a {
+    display: block;
+    padding: 12px;
+    text-align: left;
+  }
+
+  #site-header menu li a:hover {
+    background-color: #252e70;
+  }
+}
+
+/* ----- hero banner and page intro ----- */
+.hero {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+}
+
+.page-intro {
+  padding: 60px 0 40px;
+}
+
+.page-intro h1 {
+  margin-bottom: 16px;
+}
+
+.page-intro p {
+  margin-bottom: 12px;
+  max-width: 640px;
+}
+/* Cooper-S Driving mp4 */ 
+
+.video-hero {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  object-position: center;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.video-hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.video-hero-content h1 {
+  font-size: 50px;
+  margin-bottom: 240px;
+  font-family: "Dancing Script", sans-serif;
+  color:#f4c430;
+}
+.video-hero-content p{
+  font-size: 50px;
+  margin-bottom: 240px;
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;
+  font-size: 22px;
+  margin-bottom: 3.5px;
+  font-weight: bold;
+}
+
+.video-hero-button {
+  display: inline-block;
+  padding: 7px 30px;
+  background: #f4c430;
+  color: #0f7173;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.video-hero-button:hover {
+  background: #ddd;
+}
+
+@media (max-width: 600px) {
+  .video-hero {
+    height: 400px;
+  }
+  .video-hero-content h1 {
+    font-size: 30px;
+  }
+}
+
+/****************************************************************************************/
+/*------------------------------- Index  ----------------------------------------*/
+/****************************************************************************************/
+/* 
+1.1
+*/
+
+.home-facts-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.home-facts-heading {
+  margin-bottom: 35px;
+  font-size: 30px;
+  font-family: "Dancing Script", sans-serif;
+  color: #0f7173;
+}
+
+
+.favourites-section{
+
+}
+.card-grid{
+
+}
+
+.card h3{
+  text-decoration: none;
+  font-family: "Dancing Script", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 2.5rem;
+  color: #0f7173;	
+}
+.card p{
+  text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 1rem;
+  color: #708090;
+
+}
+
+.home-facts-grid {
+  display: grid;
+  grid-template-areas:
+    "card1 card2 card3"
+    "card4 card5 card6";
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  align-items: start;
+  width: 110%;
+}
+
+.home-fact-card {
+  padding: 30px 20px;
+  border-radius: 8px;
+  background-color: #f4f3f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  box-sizing: border-box;
+  font-size: .8rem;
+  text-align: left;
+}
+.home-card1 {
+  grid-area: card1;
+  text-align: center;
+}
+.home-card2 {
+  grid-area: card2;
+  text-align: center;
+}
+.home-card3 {
+  grid-area: card3;
+  text-align: center;
+}
+.home-card4 {
+  grid-area: card4;
+  text-align: center;
+}
+.home-card5 {
+  grid-area: card5;
+  text-align: center;
+}
+.home-card6 {
+  grid-area: card6;
+  text-align: center;
+}
+
+/* Bottom three expandable cards */
+.home-expand-card {
+  max-height: 260px;
+  overflow: hidden;
+  cursor: pointer;
+  font-family: "Raleway", sans-serif;
+  transition: all 500ms ease-in-out;
+}
+
+.home-expand-card:hover {
+  max-height: 650px;
+  background-color: rgba(189, 226, 255, 0.5);
+  box-shadow: 0 0 8px #d3d3d3;
+}
+
+/* Images inside expandable cards */
+.home-expand-card img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: 170px;
+  object-fit: cover;
+  margin: 15px auto;
+}
+
+/* hidden text for cards */
+.home-hidden-info {
+  opacity: 0;
+  transition: opacity 500ms ease-in-out;
+}
+
+.home-expand-card:hover .home-hidden-info {
+  opacity: 1;
+}
+
+.home-fact-card:hover {
+  transform: translateY(-6px);
+  background-color: #e8e5df;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.home-fact-card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.home-fact-card p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Flip card home page */
+.home-flip-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.home-flip-heading {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.home-flip-intro {
+  margin-bottom: 30px;
+}
+
+.home-flip-container {
+  width: 100%;
+  max-width: 650px;
+  height: 380px;
+  margin: 0 auto;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.home-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-card-link:hover {
+  color: inherit;
+}
+
+.home-flipper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.home-flip-container.hover .home-flipper {
+  transform: rotateY(180deg);
+}
+
+.home-flip-front, .home-flip-back {
+  position: absolute;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  backface-visibility: hidden;
+  border-radius: 10px;
+}
+
+/* Front of flip card */
+.home-flip-front {
+  background-color: #222;
+  color: white;
+  position: absolute;
+}
+
+.home-flip-front img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* text overlay  */
+.home-flip-front-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.home-flip-front-text h3 {
+  font-size: 22px;
+  margin: 5px 0 8px;
+}
+
+.home-flip-front-text p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Cooper-s side of flip card */
+.home-flip-back {
+  transform: rotateY(180deg);
+  background-color: #222;
+  color: white;
+}
+
+.home-flip-back img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Flip card back   */
+.home-flip-back-text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  padding: 20px;
+}
+
+.home-flip-back-text h3 {
+  font-size: 22px;
+  margin: 5px 0 8px;
+}
+
+.home-flip-back-text p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+
+/****************************************************************************************/
+
+/* Homepage flip card adaptive */
+@media (max-width: 800px) {
+  .home-facts-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+  "card1 card2"
+  "card3 card4"
+  "card5 card6";
+}
+}
+
+@media (max-width: 500px) {
+  .home-facts-grid {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+  "card1"
+  "card2"
+  "card3"
+  "card4"
+  "card5"
+  "card6";
+}
+}
+
+
+/****************************************************************************************/
+/*------------------------------- Mini Original ----------------------------------------*/
+/****************************************************************************************/
+
+.original-hero {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 500px; 
+}
+
+.original-hero {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 400px;
+}
+
+.original-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.original-hero-text {
+  position: absolute;
+  text-align: center;
+  top: 20%;
+  left: 50%;
+  width: 90%;
+  color: rgb(166, 226, 240);
+  transform: translate(-50%, -50%);
+  text-shadow: 2px 2px 5px black;
+}
+
+.hero-text h1 {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 20px;
+}
+/******************************************* */
+.original-hero p {
+  margin-bottom: 30px;
+}
+
+.original-hero img {
+  width: 100%;
+  max-width: 1100px;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* Image and text sections */
+.original-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 30px 20px;
+}
+
+.original-image, .original-text {
+  flex: 1;
+}
+
+.original-image img {
+  width: 100%;
+  display: block;
+}
+
+.original-text h2 {
+  margin-bottom: 20px;
+}
+
+/* Reverse the image and text */
+.original-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Features */
+.original-features {
+  padding: 60px 30px;
+  background-color: #f5f1e8;
+}
+
+.original-features h2 {
+  margin-bottom: 20px;
+}
+
+.original-features li {
+  margin-bottom: 12px;
+}
+
+/* Contact section */
+.original-contact {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 700px) {
+.original-section, .original-section.reverse {
+    flex-direction: column;
+  }
+.original-hero img {
+  height: auto;
+  }
+}
+
+/*------------ Contact Form ---------*/
+.original-contact {
+  padding: 50px 5%;
+  background-color: #f4f3f0;
+}
+
+.original-contact h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.original-contact p {
+  margin-bottom: 30px;
+}
+
+.original-contact-form {
+  width: 100%;
+}
+
+.form-row {
+  display: flex;
+  gap: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  border: 1px solid #bbb;
+  font-family: inherit;
+    
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.original-contact-form button {
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 18px 35px;
+  border: none;
+  background-color: #000;
+}
+
+.original-contact-form button:hover {
+  background-color: #192451;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .form-row {
+  flex-direction: column;
+  gap: 0;
+  }
+
+  .original-contact h2 {
+  font-size: 25px;
+  }
+}
+/****************************************************************************************/
+/*------------------------------- Mini Clubman ----------------------------------------*/
+/****************************************************************************************/
+.clubman-hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.clubman-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.clubman-hero-text {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 90%;
+  text-shadow: 2px 2px 5px black;
+}
+
+.clubman-hero-text h1 {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.clubman-hero-text p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* Image Section */
+.clubman-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 70px 20px;
+}
+
+.clubman-image, .clubman-text {
+  flex: 1;
+}
+
+.clubman-image img {
+  width: 100%;
+  display: block;
+}
+
+.clubman-text h2 {
+  margin-bottom: 20px;
+}
+
+/* Reverse the image and text */
+
+.clubman-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Features and Specs */
+.clubman-features {
+  padding: 60px 30px;
+  background-color: #f5f1e8;
+}
+
+.clubman-features h2 {
+  margin-bottom: 20px;
+}
+
+.clubman-features li {
+  margin-bottom: 12px;
+}
+
+/* Contact Form */
+.clubman-contact {
+  text-align: center;
+  padding: 50px 5%;
+  background-color: #f4f3f0;
+}
+
+.clubman-contact h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.clubman-contact p {
+  margin-bottom: 30px;
+}
+
+.clubman-contact-form {
+  width: 100%;
+}
+
+/* Contact form layout */
+.form-row {
+  display: flex;
+  gap: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  border: 1px solid #bbb;
+  font-family: inherit;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+/* Submit button */
+.clubman-contact-form button {
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 18px 35px;
+  border: none;
+  background-color: #000;
+}
+
+.clubman-contact-form button:hover {
+  background-color: #192451;
+}
+
+/* Media Querries for responsive */
+@media (max-width: 700px) {
+  .clubman-section, .clubman-section.reverse {
+    flex-direction: column;
+  }
+  .clubman-hero {
+    height: 400px;
+  }
+  .clubman-hero-text h1 {
+    font-size: 35px;
+  }
+    .clubman-hero img {
+    height: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+.form-row {
+flex-direction: column;
+    gap: 0;
+  }
+  .clubman-contact h2 {
+    font-size: 25px;
+  }
+}
+
+
+/****************************************************************************************/
+/*------------------------------- Mini Cooper-S ----------------------------------------*/
+/****************************************************************************************/
+.cooper-s-hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.cooper-s-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.cooper-s-hero-text {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 90%;
+  text-shadow: 2px 2px 5px black;
+}
+
+.cooper-s-hero-text h1 {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.cooper-s-hero-text p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* Images */
+
+.cooper-s-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 20px;
+}
+
+.cooper-s-image, .cooper-s-text {
+  flex: 1;
+}
+
+.cooper-s-image img {
+  width: 100%;
+  display: block;
+}
+
+.cooper-s-text h2 {
+  margin-bottom: 20px;
+}
+
+/* Reverse the image and text */
+
+.cooper-s-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Features and Specifications */
+.cooper-s-features {
+  padding: 60px 30px;
+  background-color: #f5f1e8;
+}
+
+.cooper-s-features h2 {
+  margin-bottom: 20px;
+}
+
+.cooper-s-features li {
+  margin-bottom: 5px;
+}
+
+/* Contact Section */
+.cooper-s-contact {
+  text-align: center;
+  padding: 50px 5%;
+  background-color: #f4f3f0;
+}
+
+.cooper-s-contact h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.cooper-s-contact p {
+  margin-bottom: 30px;
+}
+
+.cooper-s-contact-form {
+  width: 100%;
+}
+
+/* Contact form layout */
+
+.form-row {
+  display: flex;
+  gap: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  border: 1px solid #bbb;
+  font-family: inherit;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Submit button */
+
+.cooper-s-contact-form button {
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 18px 35px;
+  border: none;
+  background-color: #000;
+}
+
+.cooper-s-contact-form button:hover {
+  background-color: #192451;
+}
+
+/* Responsive Media Querries */
+
+
+@media (max-width: 700px) {
+  .cooper-s-section, .cooper-s-section.reverse {
+    flex-direction: column;
+  }
+
+  .cooper-s-hero {
+    height: 400px;
+  }
+  .cooper-s-hero-text h1 {
+    font-size: 35px;
+  }
+  .cooper-s-hero img {
+    height: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  .cooper-s-contact h2 {
+    font-size: 25px;
+  }
+}
+
+
+/*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+/*-------------------------------     Footer   ----------------------------------------*/
+/*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+#site-footer {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 32px 20px;
+  margin-top: 40px;
+  text-align: center;
+  background-color: #004081;
+  color: #E8E4D9;
+  font-size: 14px;
+}
+
+#site-footer p {
+  margin: 5px 0;
+  line-height: 1.6;
+  font-family: "Encode Sans", sans-serif;
+}

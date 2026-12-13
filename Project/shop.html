@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Classic Mini collection and find your favourite model.">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Encode+Sans:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Spirax&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/components.js" defer></script>
+  <script src="./js/main.js" defer></script>
+  <script src="./js/shop.js" defer></script>
+  <title>Shop | The Classic Mini</title>
+</head>
+  <body data-page="shop">
+
+  <!-- JavaScript fills the header -->
+  <header id="site-header"></header>
+  <main>
+    <!-- SHOP BANNER -->
+    <section class="shop-hero">
+      <img src="img/mini-shop-banner.jpg" alt="Sea of mini's">
+      <div class="shop-hero-overlay"></div>
+      <div class="shop-hero-content">
+        <h1>The Classic Mini Collection</h1>
+        <p>Iconic models. One unforgettable legacy.</p>
+      </div>
+    </section>
+
+  <!-- Shop Intro -->
+    <section class="shop-intro">
+      <h2>Find Your Perfect Mini</h2>
+      <p> Explore our collection of classic Mini models. <br> From the original icon to the legendary Cooper S and distinctive Clubman, discover the Mini that captures your imagination.</p>
+    </section>
+        <!-- Selection catalog -->
+    <section class="shop-finder">
+      <h2>Pick Your Mini</h2>
+      <p>Select your preferred colour and engine size.</p>
+      <div class="shop-filter-options">
+        <div class="shop-filter-group">
+          <label for="mini-colour">Preferred Colour</label>
+            <select id="mini-colour">
+              <option value="">Choose a colour</option>
+              <option value="Tartan Red">Tartan Red</option>
+              <option value="British Racing Green">British Racing Green</option>
+              <option value="Old English White">Old English White</option>
+            </select>
+        </div>
+        <div class="shop-filter-group">
+          <label for="mini-engine">Engine Size</label>
+            <select id="mini-engine">
+              <option value="">All Engine Sizes</option>
+              <option value="850">850cc</option>
+              <option value="998">998cc</option>
+              <option value="1071">1071cc - Cooper S</option>
+              <option value="1275">1275cc</option>
+              </select>
+        </div>
+        </div>
+          <div class="shop-filter-buttons">
+            <button type="button" id="find-mini-button">Find My Mini</button>
+            <button type="button" id="reset-mini-button">Reset</button>
+          </div>
+          <p id="shop-filter-message" aria-live="polite"></p>
+    </section>
+    <!-- Catalog selection -->
+      <section class="shop-products">
+        <h2>Explore Our Models</h2>
+        <p class="shop-products-intro">Discover the history and character behind each model.</p>
+        <div class="shop-product-grid">
+
+          <!-- OG Mini Lik -->
+            <a href="mini-original.html" class="shop-product-link" data-engines="850,998,1275">/***********************************************************/
+              <article class="shop-product-card">
+                <img src="img/mini-original1.jpg" alt="Classic Original Mini">
+                  <div class="shop-card-content">
+                    <h3>The Original Mini</h3>
+                      <p>The little car that changed the history of British motoring.</p>
+                      <p class="shop-card-detail"> Displacement: 850cc, 998cc and 1275cc</p>
+                      <span>Explore Model &rarr;</span>
+                  </div>
+              </article>
+            </a>
+            <!-- MINI COOPER S -->
+            <a href="mini-cooper-s.html" class="shop-product-link" data-engines="1071">
+              <article class="shop-product-card">
+                <img src="img/mini-cooper-s.jpg" alt="Classic Mini Cooper S">
+                  <div class="shop-card-content">
+                    <h3>Mini Cooper S</h3>
+                      <p> A performance-focused Mini with a legendary motorsport history.</p>
+                      <p class="shop-card-detail">Engine: 1071cc</p>
+                      <span>Explore Model &rarr;</span>
+                    </div>
+              </article>
+
+            </a>
+            <!-- Clubman Mini -->
+                <a href="mini-clubman.html" class="shop-product-link" data-engines="998">
+                    <article class="shop-product-card">
+                        <img src="img/mini-clubman.jpg" alt="Classic Mini Clubman">
+                        <div class="shop-card-content">
+                            <h3>Mini Clubman</h3>
+                            <p> A refreshed design with a distinctive look and classic Mini character.</p>
+                            <p class="shop-card-detail">Engine: 998cc</p>
+                            <span>Explore Model &rarr;</span>
+                        </div>
+                    </article>
+                </a>
+
+        </div>
+
+        </section>
+
+        <!-- WHY CLASSIC MINI -->
+        <section class="shop-why-mini">
+
+            <h2>More Than Just a Small Car</h2>
+
+            <p>
+                The Classic Mini became an icon of British motoring.
+                Its clever engineering, distinctive design and
+                motorsport achievements made it one of the most
+                recognisable cars in automotive history.
+            </p>
+
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section id="cta" class="cta"></section>
+
+    </main>
+
+    <!-- JavaScript fills the footer -->
+    <footer id="site-footer"></footer>
+
+</body>
+</html>
