@@ -28,7 +28,7 @@ main {
   padding: 0 20px;
 }
 
-h1 h2 h3 {
+h1 h2{
   font-family: "Dancing Script", sans-serif;
 }
 
@@ -47,6 +47,7 @@ h1 h2 h3 {
   font-size: 1.4rem;
   font-weight: bold;
   text-decoration: none;
+  font-style: italic;
 }
 
 #site-header menu {
@@ -160,13 +161,22 @@ h1 h2 h3 {
 }
 
 .page-intro h1 {
+  text-align: center;
+  font-family: "Dancing Script", sans-serif;
+  font-size: 3rem;
+  color: #0f7173;
   margin-bottom: 16px;
 }
 
 .page-intro p {
   margin-bottom: 12px;
   max-width: 640px;
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;
+  text-align: center;
+  padding-left: 17rem;
 }
+
 /* Cooper-S Driving mp4 */ 
 
 .video-hero {
@@ -245,9 +255,6 @@ h1 h2 h3 {
 /****************************************************************************************/
 /*------------------------------- Index  ----------------------------------------*/
 /****************************************************************************************/
-/* 
-1.1
-*/
 
 .home-facts-section {
   width: 100%;
@@ -262,14 +269,22 @@ h1 h2 h3 {
   font-size: 30px;
   font-family: "Dancing Script", sans-serif;
   color: #0f7173;
+  font-weight: bold;
 }
 
-
-.favourites-section{
-
+.home-facts-heading1 {
+  margin-bottom: 35px;
+  font-size: 30px;
+  font-family: "Spirax", sans-serif;
+  color: #0f7173;
+  font-weight: bold;
 }
-.card-grid{
 
+.home-fact-card-h{
+  text-decoration: none;
+  font-size: 30px;
+  font-family: "Encode Sans", sans-serif;
+  color: #0f7173;
 }
 
 .card h3{
@@ -304,7 +319,7 @@ h1 h2 h3 {
 .home-fact-card {
   padding: 30px 20px;
   border-radius: 8px;
-  background-color: #f4f3f0;
+  background-color: #e897b5;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
   transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
   box-sizing: border-box;
@@ -373,7 +388,7 @@ h1 h2 h3 {
 
 .home-fact-card:hover {
   transform: translateY(-6px);
-  background-color: #e8e5df;
+  background-color: #ecc0d0;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 
@@ -398,10 +413,20 @@ h1 h2 h3 {
 .home-flip-heading {
   font-size: 30px;
   margin-bottom: 10px;
+  font-family: "Dancing Script", sans-serif;
+  color: rgb(15, 113, 115);
+  font-weight: bold;
 }
 
 .home-flip-intro {
-  margin-bottom: 30px;
+  text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 1rem;
+  color: #708090;
+  text-align: center;
+  padding-bottom: 30px;
 }
 
 .home-flip-container {
@@ -475,11 +500,12 @@ h1 h2 h3 {
 }
 
 .home-flip-front-text h3 {
-  font-size: 22px;
+  font-size: 35px;
+  font-style: italic;
   margin: 5px 0 8px;
 }
 
-.home-flip-front-text p {
+.home-flip-front-text {
   font-size: 15px;
   line-height: 1.5;
   margin: 0;
@@ -516,10 +542,29 @@ h1 h2 h3 {
   margin: 5px 0 8px;
 }
 
-.home-flip-back-text p {
+.home-flip-hh{
+  text-decoration: none;
+  font-family: "Spirax", sans-serif;
+  font-size: 50px;
+  color: #f4c430;
+}
+
+.home-flip-h{
+  color: #f4c430;
+
+}
+.home-flip-p{
   font-size: 15px;
   line-height: 1.5;
   margin: 0;
+  color: #f4c430;
+}
+
+.home-flip-click{
+  font-size: 20px;
+  line-height: 1.8;
+  margin: 0;
+  color: #0f7173;
 }
 
 
@@ -578,6 +623,7 @@ h1 h2 h3 {
 
 .original-hero-text {
   position: absolute;
+  font-family: "Dancing Script", sans-serif;
   text-align: center;
   top: 20%;
   left: 50%;
@@ -626,6 +672,22 @@ h1 h2 h3 {
 
 .original-text h2 {
   margin-bottom: 20px;
+  text-decoration: none;
+  font-family: "Dancing Script", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 2.5rem;
+  color: #0f7173;
+}
+
+.original-text-p{
+  margin-bottom: 20px;
+  text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 1rem;
+  color: #708090;
 }
 
 /* Reverse the image and text */
@@ -635,16 +697,21 @@ h1 h2 h3 {
 
 /* Features */
 .original-features {
-  padding: 60px 30px;
+  padding: 30px 190px;
   background-color: #f5f1e8;
 }
 
 .original-features h2 {
+  font-size: 2rem;
   margin-bottom: 20px;
+  font-family: "Dancing Script", sans-serif;
+  color: #0f7173;
 }
 
 .original-features li {
   margin-bottom: 12px;
+  font-family: "Encode Sans", sans-serif;
+  text-align: left;
 }
 
 /* Contact section */
@@ -661,71 +728,6 @@ h1 h2 h3 {
 .original-hero img {
   height: auto;
   }
-}
-
-/*------------ Contact Form ---------*/
-.original-contact {
-  padding: 50px 5%;
-  background-color: #f4f3f0;
-}
-
-.original-contact h2 {
-  font-size: 32px;
-  margin-bottom: 10px;
-}
-
-.original-contact p {
-  margin-bottom: 30px;
-}
-
-.original-contact-form {
-  width: 100%;
-}
-
-.form-row {
-  display: flex;
-  gap: 30px;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  margin-bottom: 25px;
-}
-
-.form-group label {
-  font-weight: bold;
-  margin-bottom: 10px;
-}
-
-.form-group input, .form-group textarea {
-  width: 100%;
-  padding: 15px;
-  font-size: 16px;
-  border-radius: 4px;
-  box-sizing: border-box;
-  border: 1px solid #bbb;
-  font-family: inherit;
-    
-}
-
-.form-group textarea {
-  resize: vertical;
-}
-
-.original-contact-form button {
-  color: white;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 15px;
-  padding: 18px 35px;
-  border: none;
-  background-color: #000;
-}
-
-.original-contact-form button:hover {
-  background-color: #192451;
 }
 
 /* Mobile layout */
@@ -769,13 +771,17 @@ h1 h2 h3 {
 }
 
 .clubman-hero-text h1 {
-  font-size: 55px;
+  font-size: 75px;
   margin-bottom: 15px;
+  font-family: "Dancing Script", sans-serif;
+  color: #f4c430;	
 }
 
 .clubman-hero-text p {
   font-size: 20px;
   margin-bottom: 30px;
+  font-family: "Raleway", sans-serif;
+  color: #f4c430;
 }
 
 /* Image Section */
@@ -794,9 +800,23 @@ h1 h2 h3 {
   width: 100%;
   display: block;
 }
+.clubman-text h2{
+  text-decoration: none;
+  font-family: "Dancing Script", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 2.5rem;
+  color: #0f7173;
+}
 
-.clubman-text h2 {
+.clubman-text p {
   margin-bottom: 20px;
+  text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 1rem;
+  color: #708090;
 }
 
 /* Reverse the image and text */
@@ -807,84 +827,24 @@ h1 h2 h3 {
 
 /* Features and Specs */
 .clubman-features {
-  padding: 60px 30px;
+  padding: 10px 300px;
   background-color: #f5f1e8;
+  line-height: 1rem;
+  font-family: "Encode Sans", sans-serif;
 }
 
 .clubman-features h2 {
   margin-bottom: 20px;
+  font-family: "Dancing Script", sans-serif;
+  color: #0f7173;	
 }
 
 .clubman-features li {
   margin-bottom: 12px;
+  text-align: left;
+  font-family: "Encode Sans", sans-serif;
 }
 
-/* Contact Form */
-.clubman-contact {
-  text-align: center;
-  padding: 50px 5%;
-  background-color: #f4f3f0;
-}
-
-.clubman-contact h2 {
-  font-size: 32px;
-  margin-bottom: 10px;
-}
-
-.clubman-contact p {
-  margin-bottom: 30px;
-}
-
-.clubman-contact-form {
-  width: 100%;
-}
-
-/* Contact form layout */
-.form-row {
-  display: flex;
-  gap: 30px;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  margin-bottom: 25px;
-}
-
-.form-group label {
-  font-weight: bold;
-  margin-bottom: 10px;
-}
-
-.form-group input, .form-group textarea {
-  width: 100%;
-  padding: 15px;
-  font-size: 16px;
-  border-radius: 4px;
-  box-sizing: border-box;
-  border: 1px solid #bbb;
-  font-family: inherit;
-}
-
-.form-group textarea {
-  resize: vertical;
-}
-
-/* Submit button */
-.clubman-contact-form button {
-  color: white;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 15px;
-  padding: 18px 35px;
-  border: none;
-  background-color: #000;
-}
-
-.clubman-contact-form button:hover {
-  background-color: #192451;
-}
 
 /* Media Querries for responsive */
 @media (max-width: 700px) {
@@ -945,11 +905,15 @@ flex-direction: column;
 .cooper-s-hero-text h1 {
   font-size: 55px;
   margin-bottom: 15px;
+  color: #f4c430;
+  font-family: "Dancing Script", sans-serif;
 }
 
 .cooper-s-hero-text p {
   font-size: 20px;
   margin-bottom: 30px;
+  color: #f4c430;
+  font-family: "Raleway", sans-serif;
 }
 
 /* Images */
@@ -971,9 +935,23 @@ flex-direction: column;
 }
 
 .cooper-s-text h2 {
-  margin-bottom: 20px;
+  text-decoration: none;
+  font-family: "Dancing Script", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 2.5rem;
+  color: #0f7173;
 }
+.cooper-s-p {
+  margin-bottom: 20px;
+  text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  text-align: justify;
+  text-overflow: clip;
+  font-size: 1rem;
+    color: #708090;
 
+}
 /* Reverse the image and text */
 
 .cooper-s-section.reverse {
@@ -988,29 +966,39 @@ flex-direction: column;
 
 .cooper-s-features h2 {
   margin-bottom: 20px;
+  font-size: 2rem;
+  font-family: "Dancing Script", sans-serif;
+  color: #0f7173;
 }
 
 .cooper-s-features li {
-  margin-bottom: 5px;
+  padding: 10px 20px;
+  background-color: #f5f1e8;
+  line-height: 1rem;
+  font-family: "Encode Sans", sans-serif;
 }
 
-/* Contact Section */
-.cooper-s-contact {
+/*********************** Universal Contact Form *********************/
+.contact {
   text-align: center;
   padding: 50px 5%;
-  background-color: #f4f3f0;
+  background-color: #e9aec2;
 }
 
-.cooper-s-contact h2 {
+.contact h2 {
   font-size: 32px;
   margin-bottom: 10px;
+  font-family: "Dancing Script", sans-serif;
+  color: #0f7173;	
 }
 
-.cooper-s-contact p {
+.contact p {
   margin-bottom: 30px;
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;	
 }
 
-.cooper-s-contact-form {
+.contact-form {
   width: 100%;
 }
 
@@ -1031,6 +1019,8 @@ flex-direction: column;
 .form-group label {
   font-weight: bold;
   margin-bottom: 10px;
+  color: #0f7173;
+  font-style: italic;
 }
 
 .form-group input, .form-group textarea {
@@ -1048,10 +1038,10 @@ flex-direction: column;
 }
 
 /* Submit button */
-
-.cooper-s-contact-form button {
-  color: white;
+.contact-form button {
+  color: #f4c430;
   border-radius: 4px;
+  font-family: "Raleway", sans-serif;
   cursor: pointer;
   font-size: 15px;
   padding: 18px 35px;
@@ -1059,8 +1049,8 @@ flex-direction: column;
   background-color: #000;
 }
 
-.cooper-s-contact-form button:hover {
-  background-color: #192451;
+.contact-form button:hover {
+  background-color: #E8E4D9;
 }
 
 /* Responsive Media Querries */
@@ -1093,9 +1083,334 @@ flex-direction: column;
 }
 
 
-/*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
-/*-------------------------------     Footer   ----------------------------------------*/
-/*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+/****************************************************************************************/
+/*--------------------------------         Shop         --------------------------------*/
+/****************************************************************************************/
+
+/* hero banner*/
+.shop-hero {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+}
+
+.shop-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.shop-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.shop-hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.shop-hero-content h1 {
+  font-family: "Spirax", sans-serif;
+  font-size: 42px;
+  margin-bottom: 300px;
+  color: #f4c430;
+}
+
+/* shop introduction */
+.shop-intro {
+  width: 85%;
+  max-width: 1000px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.shop-intro h2 {
+  font-size: 36px;
+  font-style: italic;
+  margin-bottom: 15px;
+  font-family: "Dancing Script", sans-serif;
+  color: #0f7173;
+}
+
+.shop-intro p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #708090;
+}
+
+
+/* shop finder  */
+.shop-finder {
+  width: 85%;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 35px;
+  box-sizing: border-box;
+  background-color: #e9aec2;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.shop-finder h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+  font-family: "Rubik", sans-serif;
+  color: #0f7173;
+}
+
+.shop-finder > p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  font-family: "Encode Sans", sans-serif;
+  color: #0f7173;
+}
+
+.shop-filter-options {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.shop-filter-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 8px;
+  width: 250px;
+}
+
+.shop-filter-group label {
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.shop-filter-group select {
+  font-family: "Raleway", sans-serif;
+  padding: 12px;
+  border: 1px solid #0f7173;
+  border-radius: 5px;
+  font-size: 15px;
+  background-color: #E8E4D9;
+}
+
+.shop-filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.shop-filter-buttons button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  background-color: #222;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.shop-filter-buttons button:hover {
+  background-color: #555;
+}
+
+#shop-filter-message {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+
+/* products in shop */
+.shop-products {
+  width: 90%;
+  max-width: 1100px;
+  margin: 70px auto;
+  text-align: center;
+}
+
+.shop-products h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;	
+}
+
+.shop-products-intro {
+  font-size: 16px;
+  margin-bottom: 35px;
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;
+}
+
+/* Shop Grid */
+.shop-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+
+/* PRODUCT LINKS */
+.shop-product-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* PRODUCT CARDS */
+.shop-product-card {
+  height: 100%;
+  background-color: rgb(210, 215, 220);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.shop-product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.shop-product-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.shop-card-content {
+  padding: 22px;
+  text-align: left;
+}
+
+.shop-card-content h3 {
+  font-family: "Encode Sans", sans-serif;
+  color: #0f7173;
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.shop-card-content p {
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.shop-card-detail {
+  font-weight: bold;
+}
+
+.shop-card-content span {
+  font-family: "Encode Sans", sans-serif;
+  text-align: center;
+  font-style: italic;
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #3621b8;
+  padding-left: 3rem;
+}
+
+
+/* Shop Mini why section*/
+.shop-why-mini {
+  width: 85%;
+  max-width: 900px;
+  margin: 70px auto;
+  padding: 40px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #e9aec2;
+  border-radius: 10px;
+}
+
+.shop-why-mini h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+  font-family: "Rubik", sans-serif;
+  color: #0f7173;
+}
+
+.shop-why-mini p {
+  font-size: 16px;
+  margin-bottom: 35px;
+  font-family: "Raleway", sans-serif;
+  color: #0f7173;
+}
+
+/* Mobile responsive */
+@media (max-width: 900px) {
+  .shop-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .shop-hero {
+    height: 350px;
+  }
+  .shop-hero-content h1 {
+    font-size: 30px;
+  }
+  .shop-hero-content p {
+    font-size: 18px;
+  }
+  .shop-intro {
+    width: 90%;
+  }
+  .shop-finder {
+    width: 90%;
+    padding: 25px 18px;
+  }
+  .shop-filter-options {
+    flex-direction: column;
+    align-items: center;
+  }
+  .shop-filter-group {
+    width: 100%;
+  }
+  .shop-filter-buttons {
+    flex-direction: column;
+  }
+  .shop-filter-buttons button {
+    width: 100%;
+  }
+  .shop-product-grid {
+    grid-template-columns: 1fr;
+  }
+  .shop-card-content {
+    padding: 18px;
+  }
+  .shop-why-mini {
+    width: 90%;
+    padding: 25px;
+  }
+}
+
+
+/****************************************************************************************/
+/*-------------------------------     Footer     --------------------------------------*/
+/****************************************************************************************/
 
 #site-footer {
   width: 100%;

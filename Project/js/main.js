@@ -13,7 +13,7 @@ const page = document.body.dataset.page;
 // 1.1 Metadata
 const pageMeta = {
     home: {
-        title: "HOME",
+        title: "Home",
         description: "this is a description"
     },
     about: {
